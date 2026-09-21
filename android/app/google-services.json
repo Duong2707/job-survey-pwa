@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "822256982762",
+    "project_id": "intervue-ai-10a40",
+    "storage_bucket": "intervue-ai-10a40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822256982762:android:5e46de6ac8c51109981593",
+        "android_client_info": {
+          "package_name": "com.jobai.intervue"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "822256982762-tqcja4ihl0tak0mbmakfavhkenk7offr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jobai.intervue",
+            "certificate_hash": "8e5020ef241c9321be9be4abe77ace1da1384d65"
+          }
+        },
+        {
+          "client_id": "822256982762-l44uhleen9g3hhsrdl8k3tc5as04ubs6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGt_V98vUC2DO1Z1BSzt8VmnghllKoeD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "822256982762-l44uhleen9g3hhsrdl8k3tc5as04ubs6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

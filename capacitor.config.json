@@ -1,0 +1,11 @@
+{
+  "appId": "com.jobai.intervue",
+  "appName": "InterVue AI",
+  "webDir": "dist",
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": false,
+      "providers": ["google.com"]
+    }
+  }
+}
